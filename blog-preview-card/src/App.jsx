@@ -37,6 +37,10 @@ function App() {
       </div>
 
     </section>
+    <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Eluaka Augustine Nonso</a>.
+  </footer>
     </>
   )
 }
