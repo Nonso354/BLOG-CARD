@@ -1,0 +1,44 @@
+import { useState } from 'react'
+import heroImg from './assets/Blog-Image.jpg'
+import Greg from './assets/Greg.webp'
+import reactLogo from './assets/react.svg'
+import viteLogo from './assets/vite.svg'
+import './App.css'
+
+function App() {
+  return(
+    <>
+    <section className="hero">
+      <div className="hero-content">
+    <div>
+    <img  className="hero-img" src={heroImg} alt="Hero" />
+    </div>
+    <div className="hero-text">
+      <p>Learning</p>
+    </div>
+    <div className="hero-p">
+      <p>Published 21 Dec 2023</p>
+    </div>
+    <div>
+      <h1 className="hero-h1">HTML & CSS foundations</h1>
+    </div>
+    <div className="hero-p2">
+      <p>These languages are the backbone of every<br></br> website, defining structure, content and<br></br> presentation.</p>
+    </div>
+    <div className="hero-author">
+    <div className="hero-author-img">
+      <img src={Greg} alt="Greg Hooper" />
+    </div>
+    <div>
+      <h1 className="hero-author-name">Greg Hooper</h1>
+    </div>
+
+    </div>
+      </div>
+
+    </section>
+    </>
+  )
+}
+
+export default App
