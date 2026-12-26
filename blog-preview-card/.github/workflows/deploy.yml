@@ -32,12 +32,15 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: blog-preview-card/package-lock.json
 
       - name: Install dependencies
         run: npm ci
+        working-directory: ./blog-preview-card
 
       - name: Build project
         run: npm run build
+        working-directory: ./blog-preview-card
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -45,7 +48,7 @@ jobs:
       - name: Upload build
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: ./blog-preview-card/dist
 
       - name: Deploy
         id: deployment
