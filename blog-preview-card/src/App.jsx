@@ -13,17 +13,17 @@ function App() {
     <div>
     <img  className="hero-img" src={heroImg} alt="Hero" />
     </div>
-    <div className="hero-text">
-      <p>Learning</p>
+    <div>
+      <p className="hero-text">Learning</p>
     </div>
-    <div className="hero-p">
-      <p>Published 21 Dec 2023</p>
+    <div>
+      <p className="hero-p">Published 21 Dec 2023</p>
     </div>
     <div>
       <h1 className="hero-h1">HTML & CSS foundations</h1>
     </div>
-    <div className="hero-p2">
-      <p>These languages are the backbone of every<br></br> website, defining structure, content and<br></br> presentation.</p>
+    <div>
+      <p className="hero-p2">These languages are the backbone of every<br></br> website, defining structure, content and<br></br> presentation.</p>
     </div>
     <div className="hero-author">
     <div className="hero-author-img">

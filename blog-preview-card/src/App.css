@@ -3,6 +3,9 @@
   padding:0;
   box-sizing:border-box;
 }
+.hero-h1{
+  margin:0;
+}
 .hero{
   background-color:#f4d04e;
   height: 100vh;
@@ -15,7 +18,7 @@
   flex-direction:column;
   background-color:#fff;
   padding-inline:24px;
-  padding-block:15px;
+  padding-block:24px;
   border-radius:10px;
   border: 1px solid #000;
   box-shadow: 5px 5px 0px 2px #000;
@@ -57,7 +60,9 @@
   justify-content:start;
   align-items:center;
   text-align:start;
+  margin-block:12px;
 }
+
 .hero-p2{
   display:flex;
   justify-content:start;
