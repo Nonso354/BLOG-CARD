@@ -26,7 +26,7 @@ Users should be able to:
 
 ### Screenshot
 
-![](assets/images/Card-Screenshot.png)
+![](assets/images/Screenshot.png)
 
 ### Links
 
