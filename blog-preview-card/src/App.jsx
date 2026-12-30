@@ -1,8 +1,5 @@
-import { useState } from 'react'
 import heroImg from './assets/Blog-Image.jpg'
 import Greg from './assets/Greg.webp'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
 
 function App() {
@@ -23,7 +20,7 @@ function App() {
       <h1 className="hero-h1">HTML & CSS foundations</h1>
     </div>
     <div>
-      <p className="hero-p2">These languages are the backbone of every<br></br> website, defining structure, content and<br></br> presentation.</p>
+      <p className="hero-p2">These languages are the backbone of every website, defining structure, content and presentation.</p>
     </div>
     <div className="hero-author">
     <div className="hero-author-img">
@@ -37,7 +34,7 @@ function App() {
       </div>
 
     </section>
-    <footer class="attribution">
+    <footer className="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
     Coded by <a href="#">Eluaka Augustine Nonso</a>.
   </footer>
